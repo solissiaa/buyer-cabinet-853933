@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Заявка № 853933 · СнабПро</title>
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <div class="brand">
+          <img src="mark.svg" alt="" width="36" height="36" />СнабПро
+        </div>
+        <span class="subtitle">Кабинет покупателя</span>
+        <button id="buyer" aria-haspopup="dialog"></button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="heading">
+        <h1>Заявка № <span id="number"></span></h1>
+        <label id="demo"
+          ><span>Демо</span
+          ><select aria-label="Демонстрация этапов обработки">
+            <option>Заявка принята</option>
+            <option selected>Подбор товаров</option>
+            <option>Согласование</option>
+            <option>Заявка завершена</option>
+          </select></label
+        >
+      </div>
+      <div class="summary" aria-live="polite">
+        <section id="progress"></section>
+        <section id="bill"></section>
+      </div>
+      <section class="products">
+        <div class="toolbar">
+          <h2>Состав заявки</h2>
+          <div id="filters" role="group" aria-label="Фильтр позиций"></div>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Ваша заявка</th>
+              <th>Предложение поставщика</th>
+              <th>Кол-во</th>
+              <th>Цена за ед.</th>
+              <th>Сумма</th>
+              <th>Отгрузка</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <div id="total"></div>
+      </section>
+      <footer>
+        Учебная заявка · Все реквизиты вымышлены. Счёт не предназначен для
+        оплаты.
+      </footer>
+    </main>
+    <dialog aria-labelledby="dialogTitle">
+      <button aria-label="Закрыть" id="close">×</button>
+      <h2 id="dialogTitle">Покупатель и плательщик</h2>
+      <dl></dl>
+      <small>Учебные реквизиты. Не для реальных платежей.</small>
+    </dialog>
+  </body>
+</html>
